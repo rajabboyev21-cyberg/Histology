@@ -1,0 +1,123 @@
+﻿<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Page 5 - Test</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* Hamburger menu CSS */
+.hamburger {
+    font-size: 30px;
+    cursor: pointer;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1001;
+    color: #007700;
+}
+
+.side-menu {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0,77,0,0.95);
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 60px;
+    z-index: 1000;
+}
+
+.side-menu a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.side-menu a:hover {
+    background-color: #004d00;
+}
+
+/* Test sahifa dizayni */
+.test-container {
+    background-color: rgba(255,255,255,0.85);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px;
+    margin: 80px auto 40px; /* yuqoridan menyu uchun joy qoldirildi */
+}
+button {
+    background-color: #006600;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button:hover { background-color: #004d00; }
+#result { font-weight: bold; margin-top: 20px; font-size: 18px; color: #cc0000; }
+</style>
+</head>
+<body>
+
+<!-- Hamburger menu -->
+<div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+<nav id="sideMenu" class="side-menu">
+  <a href="index.html">Bosh sahifa</a>
+  <a href="page1.html">Page 1</a>
+  <a href="page2.html">Page 2</a>
+  <a href="page3.html">Page 3</a>
+  <a href="page4.html">Xulosa</a>
+  <a href="page5.html">Test</a>
+  <a href="page6.html">Foydalanilgan adabiyotlar</a>
+</nav>
+
+<script>
+function toggleMenu() {
+  const menu = document.getElementById("sideMenu");
+  if (menu.style.width === "250px") {
+    menu.style.width = "0";
+  } else {
+    menu.style.width = "250px";
+  }
+}
+</script>
+
+<!-- Test kontenti -->
+<div class="test-container">
+<h2>Gistologiya Test Savollari</h2>
+<form id="quizForm">
+<!-- 1-savoldan 10-savolgacha HTML kodini shu yerga joylang, sen yuborgan kodi -->
+<!-- Misol uchun 1-savol -->
+<div class="question">
+<p>1. Epitel to‘qimaning asosiy vazifasi nima?</P><INPUT type=radio value=0 name=q1> Qon aylanishini ta’minlash<BR><INPUT type=radio value=1 name=q1> Himoya va qoplama<BR><INPUT type=radio value=0 name=q1> Harakatni ta’minlash<BR><INPUT type=radio value=0 name=q1> Signal uzatish </DIV> <DIV class=question> <P>2. Epitel to‘qima hujayralari qayerga yopishgan?</P><INPUT type=radio value=0 name=q2> Qon tomirlarga<BR><INPUT type=radio value=1 name=q2> Bazal membranaga<BR><INPUT type=radio value=0 name=q2> Mushak tolalariga<BR><INPUT type=radio value=0 name=q2> Hujayralararo modda bilan erkin </DIV> <DIV class=question> <P>3. Ko‘p qatlamli silliq epitel qayerda uchraydi?</P><INPUT type=radio value=1 name=q3> Teri epidermisi<BR><INPUT type=radio value=0 name=q3> Buyrak kanaliklari<BR><INPUT type=radio value=0 name=q3> O‘pka alveolalari<BR><INPUT type=radio value=0 name=q3> Ichak qoplamlari </DIV> <DIV class=question> <P>4. Bog‘lovchi to‘qimaning asosiy tarkibiy qismi nima?</P><INPUT type=radio value=0 name=q4> Hujayralar qatlamlari<BR><INPUT type=radio value=1 name=q4> Hujayralararo modda va tolalar<BR><INPUT type=radio value=0 name=q4> Nerv tolalari<BR><INPUT type=radio value=0 name=q4> Apikal membrana </DIV> <DIV class=question> <P>5. Qon qaysi to‘qima turiga kiradi?</P><INPUT type=radio value=1 name=q5> Bog‘lovchi to‘qimaga<BR><INPUT type=radio value=0 name=q5> Epitel to‘qimaga<BR><INPUT type=radio value=0 name=q5> Mushak to‘qimaga<BR><INPUT type=radio value=0 name=q5> Nerv to‘qimaga </DIV> <DIV class=question> <P>6. Yog‘ to‘qimasining asosiy vazifasi nima?</P><INPUT type=radio value=0 name=q6> Gaz almashinuvi<BR><INPUT type=radio value=1 name=q6> Energiya zahirasi va organlarni himoya qilish<BR><INPUT type=radio value=0 name=q6> Signal uzatish<BR><INPUT type=radio value=0 name=q6> Mushak harakati </DIV> <DIV class=question> <P>7. Epitel to‘qima apikal yuzasi nimaga aloqada bo‘ladi?</P><INPUT type=radio value=0 name=q7> Bazal membraga<BR><INPUT type=radio value=1 name=q7> Tashqi muhit yoki organ ichki qoplamiga<BR><INPUT type=radio value=0 name=q7> Nerv tolalariga<BR><INPUT type=radio value=0 name=q7> Mushak tolalariga </DIV> <DIV class=question> <P>8. Kollagen tolalari qaysi vazifani bajaradi?</P><INPUT type=radio value=1 name=q8> Mustahkamlikni ta’minlash<BR><INPUT type=radio value=0 name=q8> Signal uzatish<BR><INPUT type=radio value=0 name=q8> Yog‘ saqlash<BR><INPUT type=radio value=0 name=q8> Kislorod tashish </DIV> <DIV class=question> <P>9. Epitel to‘qima qaysi tizimda sezgi funktsiyasini bajaradi?</P><INPUT type=radio value=1 name=q9> Sezgi organlarida (til, burun, quloq)<BR><INPUT type=radio value=0 name=q9> Mushak tizimida<BR><INPUT type=radio value=0 name=q9> Skelet tizimida<BR><INPUT type=radio value=0 name=q9> Qon tizimida </DIV> <DIV class=question> <P>10. Bog‘lovchi to‘qimaning elastik to‘qimasi qayerda uchraydi?</P><INPUT type=radio value=0 name=q10> Suyakda<BR><INPUT type=radio value=0 name=q10> Yog‘da<BR><INPUT type=radio value=1 name=q10> Qon tomirlar devorida<BR><INPUT type=radio value=0 name=q10> Epitel qoplamida
+</div>
+<!-- Shu tarzda barcha savollar -->
+<button type="button" onclick="checkQuiz()">Natijani Ko‘rsatish</button>
+</form>
+<div id="result"></div>
+</div>
+
+<script>
+function checkQuiz() {
+    var total = 10;
+    var score = 0;
+    for (var i = 1; i <= total; i++) {
+        var q = document.getElementsByName('q'+i);
+        for (var j = 0; j < q.length; j++) {
+            if (q[j].checked && q[j].value == "1") {
+                score++;
+            }
+        }
+    }
+    document.getElementById('result').innerHTML = "Sizning natijangiz: " + score + " / " + total;
+}
+</script>
+
+</body>
+</html>

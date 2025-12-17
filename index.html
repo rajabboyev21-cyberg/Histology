@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Gistologiya Elektron Darslik</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* Hamburger menu uchun CSS */
+.hamburger {
+    font-size: 30px;
+    cursor: pointer;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1001;
+    color: #007700;
+}
+
+.side-menu {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0,77,0,0.95);
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 60px;
+    z-index: 1000;
+}
+
+.side-menu a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.side-menu a:hover {
+    background-color: #004d00;
+}
+</style>
+</head>
+<body>
+
+<!-- Hamburger tugma va menyu (iframe o‘rniga bevosita kod) -->
+<div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+<nav id="sideMenu" class="side-menu">
+  <a href="index.html">Bosh sahifa</a>
+  <a href="page1.html">Page 1</a>
+  <a href="page2.html">1-bob</a>
+  <a href="page3.html">2-bob</a>
+  <a href="page4.html">Xulosa</a>
+  <a href="page5.html">Test</a>
+  <a href="page6.html">Foydalanilgan adabiyotlar</a>
+</nav>
+
+<script>
+function toggleMenu() {
+  const menu = document.getElementById("sideMenu");
+  if (menu.style.width === "250px") {
+    menu.style.width = "0";
+  } else {
+    menu.style.width = "250px";
+  }
+}
+</script>
+
+<!-- Asosiy kontent -->
+<div class="container">
+<h1>Gistologiya Elektron Darslik</h1>
+<img alt="Bosh sahifa rasm" src="images/image3.jpg">
+<p>Gistologiya elektron darsligi” – bu o‘quvchilarga to‘qimalar tuzilishi va 
+vazifalarini interaktiv, vizual va oson tushuniladigan shaklda o‘rgatishga 
+mo‘ljallangan raqamli o‘quv vositasi. 1. Maqsadi O‘quvchilarga mustaqil 
+o‘rganish imkoniyatini yaratish. Murakkab mavzularni rasmlar va interaktiv 
+testlar orqali tushuntirish. O‘quvchilarning bilimini tez va samarali 
+tekshirish. 2. Tuzilishi Darslik quyidagi bo‘limlardan iborat: Bosh sahifa – 
+darslikning umumiy tavsifi va navigatsiya. Kirish – gistologiya fanining 
+mohiyati va o‘quvchidan nimalar kutilishi haqida qisqacha ma’lumot. 1-bob: 
+Epitel to‘qimalar – epitel to‘qimalarning tuzilishi, shakllari va vazifalari. 
+2-bob: Bog‘lovchi to‘qimalar – bog‘lovchi to‘qimalarning turlari va organizmdagi 
+funksiyalari. Xulosa – o‘rganilgan bilimlarni qisqacha takrorlash. Test 
+savollari – interaktiv savollar orqali o‘quvchining bilimini baholash. 
+Foydalanilgan adabiyotlar – mavzu bo‘yicha asosiy manbalarni ko‘rsatish. Har bir 
+sahifada: Bitta rasm mavjud (test sahifasida rasm yo‘q). Orqa fon bilan dizayni 
+chiroyli qilinadi. Navigatsiya orqali sahifalar orasida osongina o‘tish mumkin. 
+3. Afzalliklari Interaktivlik: Testlar orqali o‘quvchining bilim darajasi 
+aniqlanadi. Vizual tushuntirish: Rasmlar va diagrammalar murakkab tushunchalarni 
+oson tushuntiradi. Moslashuvchanlik: Kompyuter, planshet yoki smartfonda 
+ishlatish mumkin. O‘quv jarayonini qo‘llab-quvvatlash: Sinfda o‘qituvchi bilan 
+birga yoki mustaqil o‘rganish uchun qulay. 4. Texnologik imkoniyatlari HTML, CSS 
+va JavaScript yordamida sahifalararo navigatsiya va interaktiv testlar. Rasm va 
+fon orqali dizayn va vizual chiroy. Natijani ko‘rsatish funksiyasi: testda 
+to‘g‘ri javoblar va ball ko‘rsatiladi. Responsive dizayn: barcha qurilmalarda 
+o‘qish qulay.</p>
+</div>
+
+</body>
+</html>

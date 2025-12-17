@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Page 1 - Kirish</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* Hamburger menu CSS */
+.hamburger {
+    font-size: 30px;
+    cursor: pointer;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1001;
+    color: #007700;
+}
+
+.side-menu {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0,77,0,0.95);
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 60px;
+    z-index: 1000;
+}
+
+.side-menu a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.side-menu a:hover {
+    background-color: #004d00;
+}
+</style>
+</head>
+<body>
+
+<!-- Hamburger tugma va menyu -->
+<div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+<nav id="sideMenu" class="side-menu">
+  <a href="index.html">Bosh sahifa</a>
+  <a href="page1.html">Page 1</a>
+  <a href="page2.html">1-bob</a>
+  <a href="page3.html">2-bob</a>
+  <a href="page4.html">Xulosa</a>
+  <a href="page5.html">Test</a>
+  <a href="page6.html">Foydalanilgan adabiyotlar</a>
+</nav>
+
+<script>
+function toggleMenu() {
+  const menu = document.getElementById("sideMenu");
+  if (menu.style.width === "250px") {
+    menu.style.width = "0";
+  } else {
+    menu.style.width = "250px";
+  }
+}
+</script>
+
+<!-- Asosiy kontent -->
+<div class="container">
+<h2>Kirish</h2>
+<img alt="Kirish rasm" src="images/images.jpg">
+<p>
+Gistologiya fanining mohiyati va ahamiyati Gistologiya — bu biologiyaning asosiy bo‘limlaridan biri bo‘lib, u organizm to‘qimalarining tuzilishi, tarkibi va funktsiyalarini o‘rganadi. Ushbu fan inson va hayvon organizmining mikroskopik darajadagi tuzilishini tadqiq etadi, shuningdek, patologik holatlar va kasalliklarni aniqlashda muhim o‘rin tutadi. To‘qimalar — bu bir xil hujayra turi va interselyulyar moddalardan tashkil topgan, birgalikda biror funktsiyani bajaradigan hujayra birikmalaridir. To‘qimalar organizmda turli vazifalarni bajaradi, masalan, himoya qilish, moddalarni almashinish, shakl va harakatni ta’minlash. Shuning uchun gistologiya fani nafaqat biologiya, balki tibbiyot va boshqa sog‘liqni saqlash sohalari uchun ham asosiy fan hisoblanadi. Gistologiya fanining asosiy vazifalari quyidagilardan iborat: Organizmning mikroskopik tuzilishini o‘rganish – hujayra va to‘qima darajasida strukturani aniqlash. To‘qimalarning funktsiyalarini tushuntirish – har bir to‘qima organizmning umumiy faoliyatida qanday rol o‘ynashini aniqlash. Kasalliklarni oldindan aniqlash va tadqiq qilish – patologik holatlarni mikroskop orqali ko‘rish va diagnostika qilish. Gistologiyaning ahamiyati faqat nazariy bilim berish bilan cheklanmaydi. U tibbiyot, farmakologiya, genetik tadqiqotlar, transplantologiya, immunologiya va boshqa sohalarda ham keng qo‘llaniladi. Misol uchun, hujayra va to‘qimalarning normal tuzilishini bilmasdan, kasalliklarning qanday rivojlanishini tushunish qiyin. Shuning uchun gistologiya tibbiyot sohasida asosiy bilim manbai hisoblanadi. Gistologiyaning rivojlanishi Gistologiya tarixi 17-asrga borib taqaladi, bu davrda mikroskop ixtiro qilindi va odamlar hujayra va to‘qimalarni mikroskop orqali kuzatishni boshladilar. Birinchi mikroskoplar oddiy linzalar bilan ishlagan bo‘lib, ular orqali faqat asosiy hujayra shakllarini ko‘rish mumkin edi. 18-19-asrlarda mikroskop texnologiyasi rivojlanib, turli to‘qimalarni aniqroq ko‘rish imkoniyati paydo bo‘ldi. Shu davrda epitel, bog‘lovchi, mushak va nerv to‘qimalari tasnifi shakllandi. Aynan shu davrda gistologiya mustaqil fan sifatida ajralib chiqa boshladi. Hozirgi kunda esa gistologiya zamonaviy texnologiyalar yordamida rivojlanmoqda. Masalan, elektron mikroskopiya hujayra ichidagi organellalarni ko‘rishga imkon beradi, immunohistokimyoviy usullar esa maxsus proteinlar va molekulalarni aniqlashga yordam beradi. Shu bilan birga, kompyuter tomografiyasi, lazer skanerlash mikroskoplari va 3D modellash texnologiyalari gistologik tadqiqotlarni yangi bosqichga olib chiqdi. Gistologiyaning asosiy tushunchalari Gistologiya fanida bir nechta asosiy tushunchalar mavjud: Hujayra – bu barcha to‘qimalarning asosiy birligi. Hujayra turli funktsiyalarni bajaradi va organizmning hayotiy faoliyatini ta’minlaydi. To‘qima – bir xil hujayra va interselyulyar moddalardan tashkil topgan, birgalikda ma’lum bir funktsiyani bajaruvchi hujayra birikmasi. Organ – turli to‘qimalardan tashkil topgan, ma’lum funktsiyani bajaradigan tuzilma. Masalan, yurak, jigar, o‘pka. Sistemalar – organlar birikmasi, birgalikda organizmning umumiy faoliyatini ta’minlaydi (masalan, nafas olish yoki ovqat hazm qilish tizimi). To‘qimalar asosan to‘rtta asosiy turga bo‘linadi: Epitel to‘qimalar – organizmni qoplaydi va himoya qiladi. Bog‘lovchi to‘qimalar – organlarni bog‘laydi, himoya qiladi va shakl beradi. Mushak to‘qimalar – harakatni ta’minlaydi. Nerv to‘qimalar – signallarni uzatadi va organizmning boshqaruv funksiyasini bajaradi. Har bir to‘qima turi o‘z ichida turli qavat va turlarga bo‘linadi, masalan, epitel to‘qimalar bir qatlamli yoki ko‘p qatlamli bo‘lishi mumkin, bog‘lovchi to‘qimalar esa suyak, xunuk, yog‘ va qon kabi turlarga ega.</p>
+</div>
+
+</body>
+</html>

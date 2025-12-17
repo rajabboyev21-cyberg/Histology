@@ -1,0 +1,87 @@
+﻿<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Page 4 - Xulosa</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* Hamburger menu CSS */
+.hamburger {
+    font-size: 30px;
+    cursor: pointer;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1001;
+    color: #007700;
+}
+
+.side-menu {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0,77,0,0.95);
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 60px;
+    z-index: 1000;
+}
+
+.side-menu a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.side-menu a:hover {
+    background-color: #004d00;
+}
+</style>
+</head>
+<body>
+
+<!-- Hamburger tugma va menyu -->
+<div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+<nav id="sideMenu" class="side-menu">
+  <a href="index.html">Bosh sahifa</a>
+  <a href="page1.html">Page 1</a>
+  <a href="page2.html">Page 2</a>
+  <a href="page3.html">Page 3</a>
+  <a href="page4.html">Xulosa</a>
+  <a href="page5.html">Test</a>
+  <a href="page6.html">Foydalanilgan adabiyotlar</a>
+</nav>
+
+<script>
+function toggleMenu() {
+  const menu = document.getElementById("sideMenu");
+  if (menu.style.width === "250px") {
+    menu.style.width = "0";
+  } else {
+    menu.style.width = "250px";
+  }
+}
+</script>
+
+<!-- Asosiy kontent -->
+<div class="container">
+<h2>Xulosa</h2>
+<img src="images/image4.jpg" alt="Xulosa rasm">
+<p>
+1. Gistologiya fanining ahamiyati Gistologiya — biologiyaning asosiy bo‘limlaridan biri bo‘lib, organizm to‘qimalarining mikroskopik tuzilishi, tarkibi va funktsiyalarini o‘rganadi. Ushbu fan tibbiyot, farmakologiya, transplantologiya, immunologiya va boshqa sog‘liqni saqlash sohalari uchun juda muhim. Gistologiya fanini o‘rganish orqali o‘quvchi: To‘qimalarning normal tuzilishini biladi. Kasalliklar va patologik holatlarni mikroskop orqali tushunadi. Organizmning tuzilishi va funktsiyalari haqida nazariy va amaliy bilimga ega bo‘ladi.
+<br>
+2. Epitel to‘qimalar bo‘yicha xulosa Epitel to‘qimalar tashqi va ichki organlarni qoplaydi, himoya vazifasini bajaradi. Ular hujayralarning zich birikmasidan tashkil topgan va kam interselyulyar modda bilan ajralib turadi. Epitel to‘qimalarning asosiy turlari: Bir qatlamli (kubik, silindrik, silliq) Ko‘p qatlamli (silliq, kubik, silindrik) Maxsus turlari (psevdoqatlamli, keratinized) Asosiy funktsiyalari: himoya, so‘rish, sekretsiya, ekskretor funktsiya va sezgi. Epitel to‘qimalarning normal tuzilishini bilish tibbiyotda kasalliklarni diagnostika qilish va davolash uchun zarur.
+<br>
+3. Bog‘lovchi to‘qimalar bo‘yicha xulosa Bog‘lovchi to‘qimalar organlarni bir-biriga bog‘laydi, shakl beradi va himoya qiladi. Ularning asosiy tarkibiy qismi — hujayralararo modda va turli hujayralar (fibroblastlar, makrofaglar, mast hujayralar). Bog‘lovchi to‘qimalarning turlari: Suyak to‘qimasi Xunuk to‘qima Yog‘ to‘qimasi Qon Retikulyar va elastik to‘qimalar Asosiy vazifalari: himoya, bog‘lash, shakl berish, moddalar almashinuvi va immun funktsiyasi. Bog‘lovchi to‘qimalarni bilish ortopediya, jarrohlik, transplantatsiya va kasalliklarni diagnostikada muhim.
+<br>
+4. Elektron darslikning umumiy xulosasi Bizning Gistologiya elektron darsligi o‘quvchiga quyidagi imkoniyatlarni beradi: To‘qimalarning tuzilishi va vazifalarini vizual va interaktiv shaklda o‘rganish. Rasmlar, diagrammalar va interaktiv testlar yordamida bilimni mustahkamlash. Murakkab mavzularni oson tushunish va mustaqil o‘rganish imkonini yaratadi. Test savollari orqali o‘z bilimini baholash va natijani ko‘rish imkoniyati. Shunday qilib, bu darslik zamonaviy, interaktiv va vizual yordamchi vosita sifatida o‘quvchilarga gistologiya fanini samarali o‘rganishga yordam beradi.
+</p>
+</div>
+
+</body>
+</html>

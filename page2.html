@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Page 2 - 1-bob</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* Hamburger menu CSS */
+.hamburger {
+    font-size: 30px;
+    cursor: pointer;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1001;
+    color: #007700;
+}
+
+.side-menu {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0,77,0,0.95);
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 60px;
+    z-index: 1000;
+}
+
+.side-menu a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.side-menu a:hover {
+    background-color: #004d00;
+}
+</style>
+</head>
+<body>
+
+<!-- Hamburger tugma va menyu -->
+<div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+<nav id="sideMenu" class="side-menu">
+  <a href="index.html">Bosh sahifa</a>
+  <a href="page1.html">Page 1</a>
+  <a href="page2.html">Page 2</a>
+  <a href="page3.html">2-bob</a>
+  <a href="page4.html">Xulosa</a>
+  <a href="page5.html">Test</a>
+  <a href="page6.html">Foydalanilgan adabiyotlar</a>
+</nav>
+
+<script>
+function toggleMenu() {
+  const menu = document.getElementById("sideMenu");
+  if (menu.style.width === "250px") {
+    menu.style.width = "0";
+  } else {
+    menu.style.width = "250px";
+  }
+}
+</script>
+
+<!-- Asosiy kontent -->
+<div class="container">
+<h2>1-bob: Epitel to‘qimalar</h2>
+<img src="images/image1.jpg" alt="1-bob rasm">
+<p>
+1.1  Epitel to‘qimalarning umumiy tushunchasi Epitel to‘qimalar — bu organizmni tashqi muhitdan himoya qiluvchi va ichki organlarni qoplaydigan to‘qima turi bo‘lib, ular turli funktsiyalarni bajaradi. Epitel to‘qimalar hujayralarining yaqin birikmasi va kam interselyulyar moddaga ega bo‘lishi bilan ajralib turadi. Shu sababli, ular organizmning tashqi muhit bilan bevosita aloqasida bo‘lgan joylarda, masalan, teri, ichki organlarning ichki qoplamlarida, nafas yo‘llari va oshqozon-ichak traktida keng tarqalgan. Epitel to‘qimalarning asosiy vazifalari quyidagilar: Himoya vazifasi – organizmni mexanik shikast, mikroorganizmlar va kimyoviy moddalar ta’siridan himoya qiladi. So‘rish vazifasi – ovqat hazm qilish tizimida va buyraklarda moddalarni so‘rish jarayonini ta’minlaydi. Sekretsiya – bezlar orqali turli sekretsiyalarni ajratish (masalan, teri bezlari, oshqozon bezlari). Sensitiv funktsiya – ayrim epitel to‘qimalar sezgi organlarida (masalan, til, burun) ishtirok etadi.
+<br>
+1.2 Epitel to‘qimalarning tuzilishi Epitel to‘qimalar hujayralari yaqin birikib, kam interselyulyar modda bilan bir-biriga tutashadi. Har bir hujayra apikal (yuqori) va bazal (quyi) yuzaga ega. Bazal yuzasi bazal membranaga yopishgan bo‘lib, u orqali epitel to‘qima ostidagi bog‘lovchi to‘qimaga ulanadi. Epitel to‘qimalarning asosiy xususiyatlari: Hujayralar zich birikadi, interselyulyar modda kam. Hujayralar bazal membrana orqali bog‘lovchi to‘qimaga ulanadi. Hujayralarning apikal yuzasi tashqi muhit bilan bevosita aloqada bo‘ladi. Epitel to‘qima nerv tolalariga boy, qon tomirlari esa yo‘q (ovqat va kislorod diffuziya orqali keladi).
+<br>
+1.3 Epitel to‘qimalarning turlari Epitel to‘qimalar shakl va qatlam soniga qarab bir necha turga bo‘linadi: 1.3.1 Bir qatlamli epitel Bir qatlamli kubik epitel – bu hujayralar kub shaklida bo‘lib, so‘rish va sekretsiya jarayonlarida ishtirok etadi. Misol: buyrak kanaliklaridagi epitel. Bir qatlamli silindrik epitel – uzun va tor hujayralardan tashkil topgan, ovqat hazm qilish tizimida va ichki organlarning qoplamlarida uchraydi. Bir qatlamli silliq epitel (squamous) – yupqa, tekis hujayralardan iborat bo‘lib, gaz almashinuvi va moddalarni diffuziya qilishda ishtirok etadi. Misol: o‘pka alveolalari, qon tomirlari qoplamlari. 1.3.2 Ko‘p qatlamli epitel Ko‘p qatlamli silliq epitel – bir necha qatlam hujayralardan tashkil topgan, tashqi muhitdan himoya vazifasini bajaradi. Misol: teri epidermisi. Ko‘p qatlamli kubik va silindrik epitel – maxsus hududlarda uchraydi, masalan, bezlarning chiqaruvchi kanallarida. 1.3.3 Maxsus epitel turlari Psevdoqatlamli epitel – barcha hujayralar bazal membranaga yetib bormaydi, ammo u bir qatlamli epitel ko‘rinishida bo‘ladi. Nafas yo‘llari epitelining ko‘pchilik qismi shu turga kiradi. O‘tkirlashgan (keratinized) epitel – himoya vazifasi kuchli bo‘lib, teri epidermisida uchraydi.
+<br>
+1.4 Epitel to‘qimalarning funktsiyalari Himoya – epitel to‘qimalar tashqi muhitdagi mexanik, kimyoviy va biologik ta’sirlardan organizmni himoya qiladi. Masalan, teri epidermisi mikroorganizmlardan himoya qiladi. So‘rish – ichki organlarning epitel qoplamlari oziq moddalarni va suvni so‘rib oladi. Masalan, ichak epitelining mikrovilluslari bu vazifani bajaradi. Sekretsiya – bez epitel hujayralari turli moddalarni ishlab chiqaradi, masalan, oshqozon bezlari oshqozon shirasini ajratadi. Ekskretor funktsiya – turli moddalarni chiqarib yuboradi, masalan, teri orqali ortiqcha suv va elektrolitlar. Sensitivlik – til, burun va quloqdagi epitel sezgi organlarida ishtirok etadi.
+<br>
+1.5 Epitel to‘qimalarning klinik ahamiyati Epitel to‘qimalarning normal tuzilishini bilish tibbiyot va diagnostikada juda muhim: Kasalliklar diagnostikasi – ko‘plab kasalliklar (onkologik kasalliklar, infektsiyalar) epitel tuzilishining o‘zgarishi bilan boshlanadi. Terapiya va davolash – hujayra va epitel tuzilishini bilish dori vositalarining samaradorligini oshiradi. Transplantatsiya va regeneratsiya – jarrohlik va hujayra transplantatsiyasi vaqtida epitel to‘qima vazifasini bilish muhim.
+</p>
+</div>
+
+</body>
+</html>
